@@ -13,7 +13,7 @@
 
 //define firebase
 #define FIREBASE_HOST "hamsterwheeltracker-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "FjqUuJi3ziuqposlIcFLH8Goz7jNetlQrVo1qX8k"
+#define FIREBASE_AUTH "YOUR_DATABASE_SECRET"  // not committed; set locally
 
 
 //define pinouts
